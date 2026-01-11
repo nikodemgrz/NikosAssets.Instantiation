@@ -1,0 +1,16 @@
+{
+  "name": "com.nikosassets.instantiation",
+  "displayName": "NikosAssets.Instantiation",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "keywords": [],
+  "samples": [],
+  "author": {
+    "name": "Nikodem Grzonkowski"
+  },
+  "description": "A wrapper for Unity Object instantiation either via addressables or the classic \"Instantiate()\" way. \nWith this package your code remains maintainable and flexible in how you instantiate your Objects during the project's lifetime.",
+  "documentationUrl": "https://github.com/nikodemgrz/NikosAssets.Instantiation",
+  "dependencies": {
+    "com.unity.addressables": "2.0.8"
+  }
+}
