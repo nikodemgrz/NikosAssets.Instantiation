@@ -8,7 +8,7 @@
   "author": {
     "name": "Nikodem Grzonkowski"
   },
-  "description": "A wrapper for Unity Object instantiation either via addressables or the classic \"Instantiate()\" way. \nWith this package your code remains maintainable and flexible in how you instantiate your Objects during the project's lifetime.",
+  "description": "A wrapper for Unity Object instantiation either via addressables \nor the classic \"Instantiate()\" way.  \nWith this package your code remains maintainable and flexible \nin how you instantiate your Objects during your project's lifetime \nby decoupling the specific instantiation implementation.",
   "documentationUrl": "https://github.com/nikodemgrz/NikosAssets.Instantiation",
   "dependencies": {
     "com.unity.addressables": "2.0.8"
